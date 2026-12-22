@@ -6,7 +6,7 @@ I deployed a public HTTPS endpoint backed by two private NGINX instances across 
 
 ## Architecture
 
-![AWS architecture showing the public HTTP and HTTPS listeners, two private EC2 targets, and the regional NAT gateway's separate route to the Internet Gateway](docs/images/architecture.png)
+![AWS architecture showing the public HTTP and HTTPS listeners, two private EC2 targets, and the regional NAT gateway's separate route to the Internet Gateway](as2-architecture.png)
 
 | Availability Zone | Public subnet | Private subnet |
 | --- | --- | --- |
