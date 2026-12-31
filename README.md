@@ -92,6 +92,19 @@ Failed to run module scripts-user
 - I added `0.0.0.0/0 → as2-igw` to the NAT gateway’s route table. Session Manager connected after the fix. Since the first-boot script had already stopped at the failed package install, I installed and started NGINX manually on the original instances.
 - Both targets then became healthy.
 
+**Diagnostic commands**
+
+```bash
+# Check NGINX service status
+sudo systemctl status nginx
+
+# Verify the local HTTP response
+curl -I http://127.0.0.1/
+
+# Inspect cloud-init output for installation errors
+sudo tail -n 100 /var/log/cloud-init-output.log
+```
+
 ![Session Manager showing the outbound connection timeout](screenshots/ssm-connectivity-issue.png)
 
 *The SSM Agent timed out while reaching the regional Systems Manager endpoint.*
