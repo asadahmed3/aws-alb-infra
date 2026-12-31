@@ -10,8 +10,8 @@
 I deployed a public HTTPS endpoint backed by two private NGINX instances across two Availability Zones in **AWS Canada (Central)**.
 
 - An Application Load Balancer handles web traffic.
-- Auto Scaling launches instances from a launch template
-- And I administer the private servers through AWS Systems Manager Session Manager.
+- Auto Scaling launches instances from a launch template.
+- I administer the private servers through AWS Systems Manager Session Manager.
 
 > [!NOTE]
 > **Verified result** - Both targets became **Healthy**, I connected through Session Manager, and [www.as2-a.ca](https://www.as2-a.ca/) loaded over HTTPS.
